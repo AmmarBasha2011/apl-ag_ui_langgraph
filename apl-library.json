@@ -1,0 +1,20 @@
+{
+  "name": "ag_ui_langgraph",
+  "package": "ag-ui-langgraph",
+  "version": "1.0.0",
+  "title": "مكتبة ag_ui_langgraph — مكتبة ag_ui_langgraph للغة APL للغة APL",
+  "description": "مكتبة ag_ui_langgraph للغة APL. كلمات عربية للغة APL تلف حزمة ag_ui_langgraph.",
+  "entry": "ag_ui_langgraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ag-ui-langgraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ag_ui_langgraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ag_ui_langgraph"
+}
