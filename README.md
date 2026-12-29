@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة ag_ui_langgraph للغة APL
 
 مكتبة ag_ui_langgraph للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ag_ui_langgraph`.
